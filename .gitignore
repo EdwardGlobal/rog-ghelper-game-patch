@@ -1,0 +1,11 @@
+backup/
+logs/
+*.local.*
+plan.json
+tmp/
+*.log
+.DS_Store
+Thumbs.db
+metrics.csv
+*.tmp
+worker-spec.md

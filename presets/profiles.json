@@ -1,0 +1,86 @@
+{
+  "hx_high_tdp": {
+    "description_en": "55W+ Ryzen 9 HX or Intel Core i9/Ultra 9 HX. Recommended starting point; firmware support varies. Leave Turbo (1), BIOS, overclocking and undervolting alone.",
+    "description_zh": "55W+ Ryzen 9 HX 或 Intel Core i9/Ultra 9 HX。推荐起点，机型支持情况各异。不要改增强模式（1）、BIOS、超频或降压。",
+    "removeCustomFanProfiles": true,
+    "enableWindowsGameMode": true,
+    "runtimeKeysExemptFromStrictCompare": [
+      "start_count",
+      "performance_mode",
+      "performance_0",
+      "performance_1"
+    ],
+    "settings": {
+      "limit_total_0": 60,
+      "limit_slow_0": 60,
+      "limit_fast_0": 65,
+      "limit_cpu_0": 60,
+      "auto_boost_0": 3,
+      "auto_apply_power_0": 1,
+      "auto_apply_0": 0,
+      "limit_total_2": 35,
+      "limit_slow_2": 35,
+      "limit_fast_2": 45,
+      "limit_cpu_2": 35,
+      "auto_boost_2": 3,
+      "auto_apply_power_2": 1,
+      "auto_apply_2": 0
+    }
+  },
+  "hs_u_balanced": {
+    "description_en": "35–45W Ryzen HS or Intel H/Ultra 7 H. Recommended starting point; firmware support varies. Leave Turbo (1), BIOS, overclocking and undervolting alone.",
+    "description_zh": "35–45W Ryzen HS 或 Intel H/Ultra 7 H。推荐起点，机型支持情况各异。不要改增强模式（1）、BIOS、超频或降压。",
+    "removeCustomFanProfiles": true,
+    "enableWindowsGameMode": true,
+    "runtimeKeysExemptFromStrictCompare": [
+      "start_count",
+      "performance_mode",
+      "performance_0",
+      "performance_1"
+    ],
+    "settings": {
+      "limit_total_0": 45,
+      "limit_slow_0": 45,
+      "limit_fast_0": 55,
+      "limit_cpu_0": 45,
+      "auto_boost_0": 3,
+      "auto_apply_power_0": 1,
+      "auto_apply_0": 0,
+      "limit_total_2": 25,
+      "limit_slow_2": 25,
+      "limit_fast_2": 35,
+      "limit_cpu_2": 25,
+      "auto_boost_2": 3,
+      "auto_apply_power_2": 1,
+      "auto_apply_2": 0
+    }
+  },
+  "conservative_default": {
+    "description_en": "Unclassified hardware. Recommended starting point; firmware support varies. Leave Turbo (1), BIOS, overclocking and undervolting alone.",
+    "description_zh": "未识别硬件。推荐起点，机型支持情况各异。不要改增强模式（1）、BIOS、超频或降压。",
+    "removeCustomFanProfiles": true,
+    "enableWindowsGameMode": true,
+    "runtimeKeysExemptFromStrictCompare": [
+      "start_count",
+      "performance_mode",
+      "performance_0",
+      "performance_1"
+    ],
+    "settings": {
+      "limit_total_0": 45,
+      "limit_slow_0": 45,
+      "limit_fast_0": 50,
+      "limit_cpu_0": 45,
+      "auto_boost_0": 3,
+      "auto_apply_power_0": 1,
+      "auto_apply_0": 0,
+      "limit_total_2": 28,
+      "limit_slow_2": 28,
+      "limit_fast_2": 35,
+      "limit_cpu_2": 28,
+      "auto_boost_2": 3,
+      "auto_apply_power_2": 1,
+      "auto_apply_2": 0
+    }
+  }
+}
